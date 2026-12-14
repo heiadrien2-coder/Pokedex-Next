@@ -24,9 +24,9 @@ async function getPokemons(): Promise<Pokemon[]> {
       id,
       name: pokemon.name,
       image: `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${id}.png`,
-    };   // ← ferme le "return {"
-  });    // ← ferme le "map("
-}        // ← ferme la fonction getPokemons
+    };   
+  });  
+}        
 export default async function Home() {
   const pokemons = await getPokemons();
 
